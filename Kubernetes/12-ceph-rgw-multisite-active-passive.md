@@ -330,3 +330,8 @@ python setup_ceph_multisite.py config.yaml zone-b
 
 ```
 
+
+
+## Operational and failure-mode considerations
+
+Ceph RGW multisite replication is asynchronous and does not by itself guarantee application-level consistency or immediate failover. Define replication-lag monitoring, RPO/RTO targets, site fencing, DNS or endpoint cutover, and a tested failback process. Verify metadata and data synchronization, bucket policies, object versioning, lifecycle rules, and credentials at both sites. Test with representative objects and restore workloads from the secondary site before relying on this design for disaster recovery.
