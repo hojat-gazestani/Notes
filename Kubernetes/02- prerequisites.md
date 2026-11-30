@@ -35,3 +35,7 @@ sudo sysctl --system
 lsmod | grep br_netfilter
 lsmod | grep overlay
 ```
+
+## Compatibility and safety notes
+
+These commands change host swap, AppArmor, kernel modules, and network sysctl settings. Review the security impact before disabling AppArmor, especially on systems where it provides an additional confinement layer. Confirm the settings required by your chosen Kubernetes and container-runtime versions, and validate the resulting host configuration before initializing a cluster.
