@@ -596,3 +596,8 @@ sudo systemctl enable --now ceph-failover.service
 
 
 
+
+
+## Security, backup, and restore notes
+
+The examples use MinIO/Ceph endpoints and AWS-compatible credentials. Keep access keys in Kubernetes Secrets or an approved secret-management system, restrict permissions to the required buckets, and use TLS for object-store traffic. Avoid exposing MinIO or RGW administration endpoints publicly. Before deleting or replacing a BackupStorageLocation, confirm that existing backups remain accessible. Regularly test restores, check backup and volume-snapshot status, and verify that the Velero server and object-store plugin versions are compatible. Treat the sample IP addresses and credentials as environment-specific placeholders.
