@@ -73,3 +73,7 @@ current-context: hojat.kubernetes
 kubectl -n finance delete rolebinding arman-finance-rolebinding
 kubectl create rolebinding finance-rolebinding --role=arman-finance --group=finance --namespace finance
 ```
+
+## RBAC and certificate safety
+
+These examples create a client certificate and bind a user to a namespace-scoped Role. Protect the Kubernetes CA private key: it should not be copied to ordinary user workstations or distributed with client certificate material. Use the cluster's approved certificate-signing workflow or identity provider where possible, set certificate expiry and rotation procedures, and distribute only the client certificate and key required by the user. Apply least privilege; the later example that grants wildcard resources and verbs is intentionally broad and should not be used for a normal application or human account. Review the resulting permissions with `kubectl auth can-i` and test access using the intended kubeconfig.
