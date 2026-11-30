@@ -102,3 +102,7 @@ helm repo add my-repo https://my-pages.github.io/my-repo
 helm install my-repo/hello-world --name=hello-world
 helm search repo <KEYWORD>
 ```
+
+## Chart development workflow
+
+The example demonstrates the basic chart structure and templating model. Validate charts with `helm lint`, render them with `helm template`, and test installation and upgrade behavior in a disposable namespace. Keep chart metadata and application versions accurate, define sensible values defaults, and avoid embedding credentials in templates or values files. Consider schema validation for values and tests for rendered resources as charts become more complex.
