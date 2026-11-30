@@ -139,3 +139,8 @@ crictl ps
 
 
 
+
+
+## Troubleshooting notes
+
+Set the CRI endpoint explicitly in `/etc/crictl.yaml` when automatic endpoint detection is ambiguous. For containerd, the endpoint is commonly `unix:///run/containerd/containerd.sock`, but verify the actual socket path on your host. Use `crictl info`, `crictl pods`, `crictl ps -a`, and `crictl logs` to narrow down runtime and workload failures. The downloadable archive must match the operating system and CPU architecture of the node being debugged.
