@@ -45,3 +45,7 @@ lock_path = /var/lib/cinder/tmp
 sudo service tgt restart
 sudo service cinder-volume restart
 ```
+
+## Storage safety and compatibility notes
+
+This procedure creates an LVM physical volume and volume group on `/dev/sdb`. **The selected device must be confirmed carefully:** `pvcreate` can overwrite existing storage metadata and lead to data loss. Verify the device with tools such as `lsblk` and `pvs`, ensure it contains no required data, and confirm the LVM filter matches the intended devices. Review multipath and storage-device naming where applicable. Replace sample credentials and validate the Cinder backend configuration for the target release.
