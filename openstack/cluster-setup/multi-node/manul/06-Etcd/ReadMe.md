@@ -20,3 +20,7 @@ ETCD_LISTEN_CLIENT_URLS="http://172.25.23.2:2379"
 sudo systemctl enable etcd
 sudo systemctl restart etcd
 ```
+
+## Compatibility and operational notes
+
+This etcd configuration is a single-controller example from an older deployment guide. It is not a highly available etcd cluster configuration. For production, design quorum, peer membership, TLS, backups, and recovery before deployment. Confirm that the etcd package and configuration format are supported by the selected Ubuntu and OpenStack releases, and restrict client and peer ports to the required hosts.
