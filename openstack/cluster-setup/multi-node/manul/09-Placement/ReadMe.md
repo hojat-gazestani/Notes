@@ -64,3 +64,7 @@ openstack --os-placement-api-version 1.2 resource class list --sort-column name
 
 openstack --os-placement-api-version 1.6 trait list --sort-column name
 ```
+
+## Security and compatibility notes
+
+This guide is labeled for OpenStack Xena. Replace the example Placement database and service credentials with unique secrets and protect the configuration file permissions. Confirm the Placement package, configuration options, API endpoint, and policy behavior against the target OpenStack release. After configuration, validate API reachability and resource-provider inventory before proceeding with Nova integration.
