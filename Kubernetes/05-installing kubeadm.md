@@ -33,3 +33,7 @@ sudo apt-get update
 sudo apt-get install -y kubelet kubeadm kubectl
 sudo apt-mark hold kubelet kubeadm kubectl
 ```
+
+## Version and installation notes
+
+The package repository commands in this guide are from an older Kubernetes packaging workflow. Kubernetes package repositories and signing-key procedures have changed over time. Before installing, follow the official kubeadm installation documentation for the exact Kubernetes minor version and operating system. Keep `kubeadm`, `kubelet`, and `kubectl` versions compatible, and plan upgrades deliberately rather than allowing package updates to change cluster components unexpectedly.
