@@ -104,3 +104,7 @@ sudo service nova-scheduler restart
 sudo service nova-conductor restart
 sudo service nova-novncproxy restart
 ```
+
+## Security and compatibility notes
+
+This is the controller-side Nova configuration for an OpenStack Xena-era deployment. Replace every sample credential with a unique secret and protect `nova.conf`. Confirm the database connection strings, message queue, Keystone and Placement settings, cell configuration, API endpoints, and service names against the selected release. Before production use, review TLS, policy, API exposure, service HA, logging, and database backup procedures.
