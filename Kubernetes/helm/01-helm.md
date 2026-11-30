@@ -734,3 +734,8 @@ spec:
   type: NodePort
 ```
 
+
+
+## Chart lifecycle and operational notes
+
+The examples include older Helm and chart versions. Verify the Helm CLI version, chart source, chart maintenance status, Kubernetes compatibility, and values schema before installation. Inspect rendered manifests with `helm template` and review changes with `helm diff` where available before upgrading a shared cluster. Pin chart versions for repeatable deployments, store non-secret values in version control, and supply credentials through a secret-management workflow. Review resource requests, persistence, service exposure, and upgrade or rollback behavior for stateful charts.
