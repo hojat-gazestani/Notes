@@ -204,3 +204,14 @@ Hadoop's parallelism comes from processing multiple input splits simultaneously.
 - **Reduce phase:** Multiple reducers can process different groups of keys concurrently.
 
 
+
+## What this example demonstrates
+
+This tutorial walks through a Java MapReduce word-count job: compiling the mapper and reducer, packaging the classes into a JAR, placing input data in HDFS, submitting the job, and inspecting the output.
+
+## Execution and troubleshooting notes
+
+The commands assume a Hadoop environment with a running NameNode and DataNodes, a configured client classpath, and the example HDFS paths shown above. The output directory must not already exist unless it has been safely removed. Check job logs and the YARN or MapReduce job status when output is missing or incomplete. The DataNode block-file inspection is an implementation-level diagnostic, not the normal way to read HDFS data; use HDFS client commands for routine verification.
+
+The existing execution transcript, Mermaid flowchart, screenshots, and image links are retained as tutorial material.
+
