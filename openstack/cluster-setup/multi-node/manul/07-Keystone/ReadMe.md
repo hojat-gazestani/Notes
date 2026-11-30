@@ -101,3 +101,7 @@ export OS_IMAGE_API_VERSION=2
 . admin-openrc
 openstack token issue
 ```
+
+## Security and compatibility notes
+
+This guide is labeled for OpenStack Xena and contains example credentials such as `openstack`. Treat every such value as a placeholder: generate unique strong secrets for each service, store them securely, and never commit real credentials. Restrict database, message queue, and API access to trusted networks and use TLS where appropriate. Before reusing the procedure, verify Keystone configuration options, package versions, API endpoints, and bootstrap syntax against the exact OpenStack release.
