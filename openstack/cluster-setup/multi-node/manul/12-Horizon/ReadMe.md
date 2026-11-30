@@ -47,3 +47,7 @@ WSGIApplicationGroup %{GLOBAL}
 
 sudo  systemctl reload apache2.service
 ```
+
+## Security and compatibility notes
+
+This Horizon configuration is an older Ubuntu and OpenStack Xena-era example. Confirm the supported Django, Horizon, and Python versions and review current settings before applying it. Set `ALLOWED_HOSTS` to the actual dashboard hostnames, use HTTPS, configure secure cookies and session handling, and restrict access to the dashboard. Do not copy placeholder hostnames or expose administrative access unnecessarily.
