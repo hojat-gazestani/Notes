@@ -749,3 +749,8 @@ The argocd-server is a stateless web application that loads the information abou
 
 
 
+
+
+## GitOps operational considerations
+
+A Git repository is the desired-state source, while the reconciliation controller applies and continuously corrects cluster state. Protect the repository with review requirements, branch controls, and auditable changes. Separate environments and secrets, restrict controller permissions to the namespaces and resources it manages, and define how emergency changes are reconciled back into Git. Monitor reconciliation health and test rollback through a reviewed Git change rather than relying only on manual cluster edits. Local image paths in the original notes are retained, but should be replaced with repository-relative assets if the documentation is intended to render for other readers.
