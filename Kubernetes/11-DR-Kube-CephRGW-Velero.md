@@ -152,3 +152,7 @@ velero backup-location set default \
 ```sh
 velero restore create --from-backup test-backup
 ```
+
+## Disaster-recovery design considerations
+
+Treat this architecture as a design pattern that still requires failure testing. Ceph RGW multisite replication is asynchronous, so define and measure recovery-point objectives rather than assuming zero data loss. Document which site is authoritative, how write access is fenced during failover, how Velero backup storage locations are switched, and how workloads and dependencies are restored. Test full restore into an isolated cluster and verify application consistency, secrets, persistent data, DNS, ingress, and external dependencies. A passive site is not recoverable until the restore procedure has been exercised.
