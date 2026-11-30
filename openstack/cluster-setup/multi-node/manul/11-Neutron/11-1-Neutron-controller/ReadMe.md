@@ -258,3 +258,7 @@ sudo service neutron-dhcp-agent restart
 sudo service neutron-metadata-agent restart
 sudo service neutron-l3-agent restart
 ```
+
+## Security and compatibility notes
+
+This is the Neutron controller configuration for an OpenStack Xena-era deployment. The guide contains example service credentials and environment-specific network assumptions; replace them with unique secrets and verified interface, bridge, provider-network, and tunnel settings. Validate the chosen ML2 mechanism and agent configuration as a consistent design across controller and compute nodes. Restrict API and agent communication to trusted networks and confirm compatibility with the selected release.
