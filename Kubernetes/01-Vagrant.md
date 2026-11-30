@@ -55,3 +55,8 @@ alias ipr='ip -c -br r'
 sudo sed -i 's/192.168.56.70/192.168.56.51/g' /etc/netplan/00-installer-config.yaml
 sudo netplan apply
 ```
+
+
+## Lab considerations
+
+This is a VirtualBox/Vagrant-based lab example. The VM names, local box path, hostnames, and IP addresses are environment-specific. Confirm that cloned VMs receive unique MAC addresses, hostnames, machine IDs, and network addresses before joining them to a Kubernetes cluster. Keep the original lab image references intact when adapting this guide.
