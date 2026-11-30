@@ -48,3 +48,8 @@ kubeadm join 192.168.56.50:6443 --token hsgmo9.ogxzyianiogtxceq \
 
 kubectl get pods -n kube-system
 ```
+
+
+## Cluster initialization notes
+
+This is a historical kubeadm and Calico setup example. Confirm that the Pod CIDR, API advertise address, node addresses, and Calico IP pool are consistent and do not overlap with host, service, or external networks. Generate a fresh join command with `kubeadm token create --print-join-command`; never publish a live join token or sensitive cluster bootstrap material. The token and certificate hash in the existing transcript should be treated as historical example data, not reused. Review the current Calico installation instructions for the Kubernetes version and networking mode you select.
