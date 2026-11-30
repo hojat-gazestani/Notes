@@ -96,3 +96,17 @@
 
     * (to be added)
 
+## How to use these notes
+
+The chapters are arranged as a learning path from foundational machine learning concepts through classical algorithms, neural networks, computer vision, natural language processing, retrieval-augmented generation, and MLOps.
+
+The chapter list above is retained as the existing reading index. Some entries are planned topics or lab placeholders, and not every listed item necessarily represents a completed document.
+
+## Practical study workflow
+
+- Read the concept notes before attempting the related lab.
+- Keep experiments reproducible by recording dataset sources, dependencies, configuration, and evaluation approach.
+- For model-related experiments, distinguish training results from validation and test results.
+- For deployment and MLOps topics, consider model versioning, monitoring, reproducibility, rollback, and data or model drift.
+
+Existing chapter references and tutorial links have been preserved exactly.
