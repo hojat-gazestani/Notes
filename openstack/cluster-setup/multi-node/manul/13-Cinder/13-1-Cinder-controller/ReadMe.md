@@ -82,3 +82,7 @@ sudo service apache2 restart
 
 openstack volume service list
 ```
+
+## Security and compatibility notes
+
+This is the Cinder controller-side setup for an OpenStack Xena-era deployment. Replace all example credentials with unique secrets and protect `cinder.conf`. Verify service catalog entries and endpoint paths against the target release. Review backend selection, API access, message queue connectivity, TLS, service policies, and backup/restore procedures before production use.
