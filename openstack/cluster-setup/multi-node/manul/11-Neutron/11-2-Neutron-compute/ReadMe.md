@@ -58,3 +58,7 @@ firewall_driver = neutron.agent.linux.iptables_firewall.IptablesFirewallDriver
 sudo sysctl net.bridge.bridge-nf-call-iptables
 sudo sysctl net.bridge.bridge-nf-call-ip6tables
 ```
+
+## Security and compatibility notes
+
+This compute-node guide must match the controller's Neutron mechanism drivers, network types, physical interface mappings, and security-group configuration. Replace example credentials and interface names, confirm kernel bridge and forwarding settings, and restrict management traffic to trusted networks. Validate the exact configuration options and agent packages for the selected OpenStack release before restarting networking services.
