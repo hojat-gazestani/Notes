@@ -80,3 +80,7 @@ sudo systemctl restart containerd
 sudo systemctl enable containerd
 systemctl status containerd
 ```
+
+## Compatibility notes
+
+The installation examples use pinned historical versions of containerd, runc, and CNI plugins, alongside repository and package-management commands that may have changed. Check the compatibility matrix for the Kubernetes version you intend to run and use a supported containerd release. Ensure the kubelet and container runtime use compatible cgroup drivers; on systemd-based hosts, `systemd` is commonly the recommended driver. Validate the downloaded binaries and checksums before installation.
