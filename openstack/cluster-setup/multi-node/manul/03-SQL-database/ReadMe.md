@@ -23,3 +23,7 @@ sudo service mysql restart
 
 sudo mysql_secure_installation
 ```
+
+## Compatibility, security, and operational notes
+
+This is a historical MariaDB configuration example. Review the bind address, character set, package names, and server settings for the target operating system and OpenStack release. Restrict database access to required management networks and service hosts, use unique strong database passwords, and protect database backups. Verify character-set and collation requirements for the selected release.
