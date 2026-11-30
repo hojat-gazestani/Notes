@@ -59,3 +59,7 @@ openstack compute service list --service nova-compute
 sudo su -s /bin/sh -c "nova-manage cell_v2 discover_hosts --verbose" nova
 
 ```
+
+## Security and compatibility notes
+
+This is a compute-node example for an OpenStack Xena-era deployment. Replace sample credentials and interface addresses, protect `nova.conf`, and restrict VNC proxy access to trusted networks. Verify hardware virtualization support and the correct `virt_type` for the host; using QEMU emulation can have significant performance implications. Confirm package and configuration compatibility with the controller's OpenStack release before joining the node.
