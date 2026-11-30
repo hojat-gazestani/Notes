@@ -135,3 +135,8 @@ helm upgrade -i helm-operator fluxcd/helm-operator --wait \
 
 
 ​	
+
+
+## Security and lifecycle notes
+
+This file contains GitLab endpoints, a bootstrap workflow, and examples involving deploy keys and registry credentials. Treat all tokens as secrets and never commit real token values or private keys. Grant the Flux deploy key only the permissions required by the reconciliation workflow; write access should be enabled only if Flux is expected to push changes back to the repository. Prefer HTTPS with certificate validation or SSH with host-key verification rather than disabling transport security. The Helm Operator and chart repository examples are historical; check current Flux documentation because Flux v2 uses a different architecture and command set. Review uninstall commands carefully because they remove controllers and reconciliation resources.
