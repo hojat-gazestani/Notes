@@ -206,3 +206,7 @@ kubectl get pods my-pod -o jsonpath='{range .status.containerStatuses[*]}{.name}
 my-centos	2023-06-12T05:15:40Z
 my-nginx	2023-06-12T05:14:57Z
 ```
+
+## Pod design and operational notes
+
+Pods are usually managed by higher-level controllers such as Deployments, StatefulSets, DaemonSets, or Jobs so that desired state can be reconciled after failures. Define resource requests and limits based on workload behavior, configure appropriate readiness, liveness, and startup probes, and pin production images to controlled versions or digests. Shared `emptyDir` volumes are ephemeral and are removed with the Pod; use persistent volumes when data must survive Pod replacement. The original diagrams and image links in this guide are retained.
