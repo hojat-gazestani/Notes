@@ -120,3 +120,12 @@ This is a test line
 File: hdfs://localhost:9000/user/hojat/test.txt
 Hello from Java HDFS client
 ```
+
+## What this example demonstrates
+
+This tutorial compares the basic HDFS URLStreamHandler approach with Hadoop's `FileSystem` API. It includes examples for reading files, seeking, listing directories, and reading multiple files using glob patterns.
+
+## Reproducibility notes
+
+Run the commands in an environment where the Hadoop client configuration and classpath match the target cluster. The examples use a container named `namenode`, an HDFS endpoint on `localhost:9000`, and user-specific paths; adjust those assumptions only for your own environment. The `FileSystem` API is the more complete choice when an application needs metadata, directory operations, seeking, or write access.
+
