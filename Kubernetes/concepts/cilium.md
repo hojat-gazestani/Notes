@@ -254,3 +254,8 @@ loadBalancer:
 
 ```
 
+
+
+## Networking and compatibility notes
+
+The configuration is specific to a Kubespray inventory and a particular Cilium/MetalLB design. Validate Cilium, Kubernetes, kernel, and Kubespray version compatibility before applying it. Confirm that the MetalLB address pool does not overlap with DHCP, node, Pod, Service, or other routed networks. Disabling kube-proxy changes service dataplane responsibilities; validate Cilium kube-proxy replacement, load-balancer mode, ARP behavior, and routing on every node. Test east-west, north-south, NodePort, external IP, and failure scenarios before production use.
