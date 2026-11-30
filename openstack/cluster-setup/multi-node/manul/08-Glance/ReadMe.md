@@ -104,3 +104,7 @@ wget http://download.cirros-cloud.net/0.4.0/cirros-0.4.0-x86_64-disk.img
 
 glance image-list
 ```
+
+## Security and compatibility notes
+
+This guide is labeled for OpenStack Xena. Replace all example service passwords with unique secrets and keep them out of source control. Verify the Glance API configuration, backend storage, quota options, and endpoint URLs against the selected release. Image upload and storage policies should include access control, capacity planning, integrity checks, and backup or replication appropriate to the backend.
