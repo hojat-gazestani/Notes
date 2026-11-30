@@ -152,3 +152,17 @@ hdfs dfs -cat /user/hojat/movie/output/part-r-00000
 ```
 
 
+
+## Experiment overview
+
+This lab uses the MovieLens ratings dataset to explore a MapReduce workflow for calculating average ratings per movie. It documents dataset preparation, loading source data into HDFS, splitting input into different experiment sizes, and running an aggregation job.
+
+## Data and experiment considerations
+
+- Check the dataset's terms and documentation before redistribution or use outside the lab.
+- Preserve the original input and record how each split was generated so that runs can be compared.
+- Keep output directories separate between experiment runs; Hadoop jobs generally expect a new output path.
+- Validate the mapper and reducer with a small sample before processing the full dataset.
+- Compare results using both average rating and rating count; averages based on very few ratings should not be interpreted in the same way as averages supported by many observations.
+
+The commands and experiment transcript above are retained as originally documented. Adapt local paths, container names, and HDFS locations to the environment where the lab is run.
